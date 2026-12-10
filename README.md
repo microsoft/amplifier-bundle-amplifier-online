@@ -9,14 +9,9 @@ You need the Azure CLI, signed in (`az login`), and [uv](https://docs.astral.sh/
 
 ```bash
 uv tool install git+https://github.com/microsoft/amplifier-online#subdirectory=cli
-amplifier-online config          # once; press Enter to take the default
+amplifier-online config          # once
 amplifier-online install-skill   # teaches your coding agent (Amplifier, Claude Code, Codex, OpenCode, ...)
 ```
-
-There is nothing team-specific to configure: everyone uses the same Amplifier
-Online, and `amplifier-online config` already points at it. You sign in with
-your `az login` session. To give teammates access to a project, use
-`amplifier-online owners add`.
 
 Then ask your coding agent to "put this project online with Amplifier Online".
 Or follow the [README](https://github.com/microsoft/amplifier-online#readme) and
